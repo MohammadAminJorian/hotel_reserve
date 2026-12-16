@@ -1,4 +1,14 @@
 
+<p align="center">
+  <a href="#english">🇬🇧 English</a>
+  &nbsp; | &nbsp;
+  <a href="#persian">🇮🇷 فارسی</a>
+</p>
+
+---
+
+<a id="english"></a>
+
 # 🏨 Hotel Reservation System
 
 <p align="center">
@@ -6,7 +16,7 @@
 </p>
 
 <p align="center">
-  Room Reservation • Food Management • Phone Verification • Jalali Calendar • Custom Admin Panel
+  Room Reservation • Food Management • Phone Verification • Jalali Calendar • Custom Admin
 </p>
 
 <p align="center">
@@ -21,9 +31,9 @@
 
 ## 🌟 About The Project
 
-**Hotel Reservation System** is a web application developed with **Python and Django** to manage hotel room reservations and related services.
+**Hotel Reservation System** is a web application built with **Python and Django** for managing hotel room reservations and related services.
 
-The project focuses on implementing real-world hotel reservation logic, including reservation date calculations, food quantity management, reservation conflict detection, phone number verification, and a customized Persian administration panel.
+The project focuses on implementing real-world reservation logic, including reservation date calculations, food quantity management, reservation conflict validation, phone verification, and a customized Persian administration panel.
 
 ---
 
@@ -35,41 +45,44 @@ The project focuses on implementing real-world hotel reservation logic, includin
 
 ### 🛏️ Reservation
 
-- Room reservation
-- Reservation date management
-- Automatic calculation of reservation duration
-- Reservation conflict detection
-- Custom reservation validation
+* Room reservation
+* Reservation date management
+* Automatic reservation day calculation
+* Reservation conflict detection
+* Custom reservation validation
 
 </td>
+
 <td width="50%">
 
 ### 🍽️ Food Management
 
-- Food management for reservations
-- Automatic food quantity calculation
-- Linking food orders to reservations
+* Food management for reservations
+* Automatic food quantity calculation
+* Connecting food orders to reservations
 
 </td>
 </tr>
+
 <tr>
 <td width="50%">
 
 ### 👤 User Management
 
-- Phone number verification
-- User management
-- Reservation management
+* Phone number verification
+* User management
+* Reservation management
 
 </td>
+
 <td width="50%">
 
 ### 🇮🇷 Persian Support
 
-- Customized Persian admin panel
-- Jalali calendar
-- Persian date handling
-- Right-to-left (RTL) interface support
+* Persian admin panel
+* Jalali calendar
+* Persian-friendly date handling
+* RTL-oriented interface
 
 </td>
 </tr>
@@ -121,7 +134,7 @@ The project focuses on implementing real-world hotel reservation logic, includin
 
 # 🚀 Getting Started
 
-Follow the steps below to set up and run the project locally.
+Follow the steps below to run the project locally.
 
 ### 1️⃣ Clone the repository
 
@@ -136,7 +149,7 @@ cd hotel
 python -m venv env
 ```
 
-### 3️⃣ Activate the virtual environment
+### 3️⃣ Activate the environment
 
 **Windows**
 
@@ -156,19 +169,19 @@ source env/bin/activate
 pip install -r requirements.txt
 ```
 
-### 5️⃣ Apply database migrations
+### 5️⃣ Apply migrations
 
 ```bash
 python manage.py migrate
 ```
 
-### 6️⃣ Create an administrator account
+### 6️⃣ Create an admin user
 
 ```bash
 python manage.py createsuperuser
 ```
 
-### 7️⃣ Run the development server
+### 7️⃣ Run the server
 
 ```bash
 python manage.py runserver
@@ -185,54 +198,52 @@ http://127.0.0.1:8000/
 # ⚙️ Project Structure
 
 ```text
-hotel_reserve/
+hotel/
 │
 ├── hotel/
-│   ├── hotel/
-│   │   ├── settings.py
-│   │   ├── urls.py
-│   │   └── ...
-│   │
-│   ├── ...
-│   │
-│   ├── manage.py
-│   └── requirements.txt
+│   ├── settings.py
+│   ├── urls.py
+│   └── ...
+│
+├── ...
+│
+├── manage.py
+├── requirements.txt
+├── README.md
 │
 ├── img.png
 ├── img_2.png
 ├── img_3.png
-├── img_4.png
-│
-└── README.md
+└── img_4.png
 ```
 
 ---
 
 # 🧠 What I Implemented
 
-This project goes beyond a basic Django CRUD application by implementing custom business logic for hotel reservation management.
+This project includes custom business logic rather than being only a basic Django CRUD application.
 
 ### 📅 Reservation Logic
 
 The system handles:
 
-- Reservation duration
-- Reservation date calculations
-- Available reservation dates
-- Invalid reservation dates
-- Reservation conflicts
+* Reservation duration
+* Reservation date calculations
+* Available dates
+* Invalid reservation dates
+* Reservation conflicts
 
 ### 🍽️ Food Calculation
 
-Food quantities are calculated based on reservation details and the number of reservation days.
+Food quantities are calculated based on reservation information and the number of reservation days.
 
 ### 📱 Phone Verification
 
-A phone number verification process is implemented to validate users during the application workflow.
+A phone verification flow is included to validate users during the application workflow.
 
 ### 🇮🇷 Persian Administration
 
-The administration panel has been customized for Persian-speaking users and includes Jalali calendar support.
+The administration experience has been customized for Persian-speaking users, including Jalali date support.
 
 ---
 
@@ -240,14 +251,14 @@ The administration panel has been customized for Persian-speaking users and incl
 
 Possible future improvements include:
 
-- 💳 Online payment integration
-- 📧 Email notifications
-- 📱 SMS notifications
-- 🏨 Advanced room availability management
-- 📊 Reservation analytics dashboard
-- 👥 Role-based access control
-- 🐳 Docker support
-- ☁️ Production deployment
+* 💳 Online payment integration
+* 📧 Email notifications
+* 📱 SMS notifications
+* 🏨 Advanced room availability
+* 📊 Reservation analytics dashboard
+* 👥 Role-based access control
+* 🐳 Docker deployment
+* ☁️ Production deployment
 
 ---
 
@@ -273,21 +284,31 @@ Possible future improvements include:
 
 ## ⭐ Support
 
-If you find this project useful or interesting, consider giving it a ⭐ on GitHub.
+If you found this project interesting, consider giving it a ⭐ on GitHub.
 
 ---
 
 <p align="center">
-  Built with Python & Django
+  using Python & Django
+</p>
+
+<p align="center">
+  <a href="#persian">🇮🇷 مشاهده نسخه فارسی</a>
+  &nbsp; | &nbsp;
+  <a href="#english">🇬🇧 Back to English</a>
 </p>
 
 <br>
 <br>
 
+---
+
+<a id="persian"></a>
+
 # 🇮🇷 سامانه رزرو هتل
 
 <p align="center">
-  <strong>یک پلتفرم مدرن مبتنی بر Django برای مدیریت رزرو اتاق‌های هتل</strong>
+  <strong>یک پلتفرم مدرن مبتنی بر Django برای مدیریت رزرو هتل</strong>
 </p>
 
 <p align="center">
@@ -306,9 +327,9 @@ If you find this project useful or interesting, consider giving it a ⭐ on GitH
 
 ## 🌟 درباره پروژه
 
-**سامانه رزرو هتل** یک وب‌اپلیکیشن توسعه‌یافته با **Python و Django** برای مدیریت رزرو اتاق‌های هتل و خدمات مرتبط با آن است.
+**سامانه رزرو هتل** یک وب‌اپلیکیشن ساخته‌شده با **Python و Django** برای مدیریت رزرو اتاق‌های هتل و خدمات مرتبط با آن است.
 
-تمرکز اصلی این پروژه بر پیاده‌سازی منطق واقعی رزرو هتل است؛ از جمله محاسبه مدت زمان اقامت، محاسبه تعداد غذا، تشخیص تداخل رزروها، تأیید شماره تلفن کاربران و ایجاد یک پنل مدیریت فارسی و سفارشی.
+تمرکز اصلی این پروژه روی پیاده‌سازی منطق واقعی رزرو هتل است؛ از جمله محاسبه مدت زمان رزرو، محاسبه تعداد غذا، بررسی تداخل رزروها، تأیید شماره تلفن و ایجاد یک پنل مدیریت فارسی و سفارشی.
 
 ---
 
@@ -320,41 +341,44 @@ If you find this project useful or interesting, consider giving it a ⭐ on GitH
 
 ### 🛏️ سیستم رزرو
 
-- رزرو اتاق
-- مدیریت تاریخ‌های رزرو
-- محاسبه خودکار مدت زمان رزرو
-- تشخیص تداخل رزروها
-- اعتبارسنجی اختصاصی اطلاعات رزرو
+* رزرو اتاق
+* مدیریت تاریخ رزرو
+* محاسبه خودکار تعداد روزهای رزرو
+* تشخیص تداخل رزروها
+* اعتبارسنجی اختصاصی رزرو
 
 </td>
+
 <td width="50%">
 
 ### 🍽️ مدیریت غذا
 
-- مدیریت غذای رزروها
-- محاسبه خودکار تعداد غذا
-- اتصال سفارش‌های غذا به رزروها
+* مدیریت غذای رزروها
+* محاسبه خودکار تعداد غذا
+* اتصال سفارش غذا به رزرو
 
 </td>
 </tr>
+
 <tr>
 <td width="50%">
 
 ### 👤 مدیریت کاربران
 
-- تأیید شماره تلفن کاربران
-- مدیریت کاربران
-- مدیریت رزروها
+* تأیید شماره تلفن
+* مدیریت کاربران
+* مدیریت رزروها
 
 </td>
+
 <td width="50%">
 
 ### 🇮🇷 پشتیبانی فارسی
 
-- پنل مدیریت فارسی و سفارشی
-- تقویم جلالی
-- مدیریت تاریخ‌های فارسی
-- پشتیبانی از رابط کاربری راست‌چین (RTL)
+* پنل مدیریت فارسی
+* تقویم جلالی
+* مدیریت تاریخ به زبان فارسی
+* رابط کاربری راست‌چین
 
 </td>
 </tr>
@@ -406,9 +430,9 @@ If you find this project useful or interesting, consider giving it a ⭐ on GitH
 
 # 🚀 نصب و اجرای پروژه
 
-برای نصب و اجرای پروژه به‌صورت محلی، مراحل زیر را دنبال کنید.
+برای اجرای پروژه به صورت محلی، مراحل زیر را انجام دهید.
 
-### 1️⃣ کلون کردن مخزن پروژه
+### 1️⃣ کلون کردن پروژه
 
 ```bash
 git clone https://github.com/MohammadAminJorian/hotel_reserve.git
@@ -441,25 +465,25 @@ source env/bin/activate
 pip install -r requirements.txt
 ```
 
-### 5️⃣ اجرای Migrationهای پایگاه داده
+### 5️⃣ اجرای Migration
 
 ```bash
 python manage.py migrate
 ```
 
-### 6️⃣ ساخت حساب کاربری مدیر
+### 6️⃣ ساخت کاربر مدیر
 
 ```bash
 python manage.py createsuperuser
 ```
 
-### 7️⃣ اجرای سرور توسعه
+### 7️⃣ اجرای سرور
 
 ```bash
 python manage.py runserver
 ```
 
-سپس مرورگر خود را باز کرده و به آدرس زیر مراجعه کنید:
+سپس مرورگر خود را باز کرده و به آدرس زیر بروید:
 
 ```text
 http://127.0.0.1:8000/
@@ -470,54 +494,52 @@ http://127.0.0.1:8000/
 # ⚙️ ساختار پروژه
 
 ```text
-hotel_reserve/
+hotel/
 │
 ├── hotel/
-│   ├── hotel/
-│   │   ├── settings.py
-│   │   ├── urls.py
-│   │   └── ...
-│   │
-│   ├── ...
-│   │
-│   ├── manage.py
-│   └── requirements.txt
+│   ├── settings.py
+│   ├── urls.py
+│   └── ...
+│
+├── ...
+│
+├── manage.py
+├── requirements.txt
+├── README.md
 │
 ├── img.png
 ├── img_2.png
 ├── img_3.png
-├── img_4.png
-│
-└── README.md
+└── img_4.png
 ```
 
 ---
 
 # 🧠 بخش‌هایی که پیاده‌سازی شده‌اند
 
-این پروژه فراتر از یک CRUD ساده با Django است و شامل منطق اختصاصی برای مدیریت فرآیند رزرو هتل می‌شود.
+این پروژه فقط یک CRUD ساده Django نیست و شامل منطق اختصاصی برای مدیریت رزرو است.
 
 ### 📅 منطق رزرو
 
 سیستم موارد زیر را مدیریت می‌کند:
 
-- مدت زمان اقامت
-- محاسبه تاریخ‌های رزرو
-- تاریخ‌های قابل رزرو
-- تاریخ‌های نامعتبر
-- تشخیص تداخل رزروها
+* مدت زمان رزرو
+* محاسبه تاریخ‌های رزرو
+* تاریخ‌های قابل رزرو
+* تاریخ‌های نامعتبر
+* تداخل رزروها
 
 ### 🍽️ محاسبه غذا
 
-تعداد غذاها بر اساس اطلاعات رزرو و تعداد روزهای اقامت محاسبه می‌شود.
+تعداد غذا بر اساس اطلاعات رزرو و تعداد روزهای اقامت محاسبه می‌شود.
 
 ### 📱 تأیید شماره تلفن
 
-فرآیند تأیید شماره تلفن برای اعتبارسنجی کاربران در جریان استفاده از سامانه پیاده‌سازی شده است.
+یک فرآیند تأیید شماره تلفن برای اعتبارسنجی کاربران در سیستم پیاده‌سازی شده است.
 
 ### 🇮🇷 پنل مدیریت فارسی
 
-پنل مدیریت پروژه برای کاربران فارسی‌زبان سفارشی‌سازی شده و از تقویم جلالی نیز پشتیبانی می‌کند.
+پنل مدیریت پروژه برای کاربران فارسی‌زبان سفارشی‌سازی شده و از تاریخ جلالی نیز پشتیبانی می‌کند.
 
 ---
 
@@ -525,14 +547,14 @@ hotel_reserve/
 
 برخی از قابلیت‌هایی که می‌توان در آینده به پروژه اضافه کرد:
 
-- 💳 اتصال به درگاه پرداخت آنلاین
-- 📧 ارسال اعلان و ایمیل
-- 📱 ارسال پیامک
-- 🏨 سیستم پیشرفته مدیریت ظرفیت اتاق‌ها
-- 📊 داشبورد آمار و تحلیل رزروها
-- 👥 مدیریت نقش‌ها و سطوح دسترسی کاربران
-- 🐳 پشتیبانی از Docker
-- ☁️ استقرار در محیط Production
+* 💳 اتصال به درگاه پرداخت آنلاین
+* 📧 ارسال اعلان و ایمیل
+* 📱 ارسال پیامک
+* 🏨 سیستم پیشرفته مدیریت ظرفیت اتاق‌ها
+* 📊 داشبورد آمار و تحلیل رزروها
+* 👥 سیستم مدیریت نقش‌ها و سطح دسترسی
+* 🐳 Docker
+* ☁️ استقرار در محیط Production
 
 ---
 
@@ -558,10 +580,16 @@ hotel_reserve/
 
 ## ⭐ حمایت از پروژه
 
-اگر این پروژه برای شما جالب یا کاربردی بود، می‌توانید با ثبت یک ⭐ در GitHub از آن حمایت کنید.
+اگر این پروژه برای شما جالب بود، می‌توانید با دادن یک ⭐ به Repository از پروژه حمایت کنید.
 
 ---
 
 <p align="center">
-  ساخته‌شده با Python و Django
+  ساخته‌شده با استفاده از Python و Django
+</p>
+
+<p align="center">
+  <a href="#english"> مشاهده نسخه انگلیسی</a>
+  &nbsp; | &nbsp;
+  <a href="#persian">🇮🇷 بازگشت به ابتدای فارسی</a>
 </p>
