@@ -1,6 +1,6 @@
 
 <p align="center">
-  <a href="#english">🇬🇧 English</a>
+  <a href="#english"> English</a>
   &nbsp; | &nbsp;
   <a href="#persian">🇮🇷 فارسی</a>
 </p>
