@@ -1,20 +1,21 @@
+
 # 🏨 Hotel Reservation System
 
-\<p align="center">
-&#x20; \<strong>A modern Django-based hotel reservation platform\</strong>
-\</p>
+<p align="center">
+  <strong>A modern Django-based hotel reservation platform</strong>
+</p>
 
-\<p align="center">
-&#x20; Room Reservation • Food Management • Phone Verification • Jalali Calendar • Custom Admin Panel
-\</p>
+<p align="center">
+  Room Reservation • Food Management • Phone Verification • Jalali Calendar • Custom Admin Panel
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/MohammadAminJorian/hotel_reserve](https://github.com/MohammadAminJorian/hotel_reserve)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" alt="GitHub">
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
-&#x20; \<img src="[https://img.shields.io/badge/Django-Framework-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-Framework-092E20?style=for-the-badge\&logo=django\&logoColor=white)" alt="Django">
-\</p>
+<p align="center">
+  <a href="https://github.com/MohammadAminJorian/hotel_reserve">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Django-Framework-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
+</p>
 
 ---
 
@@ -28,9 +29,9 @@ The project focuses on implementing real-world hotel reservation logic, includin
 
 ## ✨ Features
 
-\<table>
-\<tr>
-\<td width="50%">
+<table>
+<tr>
+<td width="50%">
 
 ### 🛏️ Reservation
 
@@ -40,9 +41,8 @@ The project focuses on implementing real-world hotel reservation logic, includin
 - Reservation conflict detection
 - Custom reservation validation
 
-\</td>
-
-\<td width="50%">
+</td>
+<td width="50%">
 
 ### 🍽️ Food Management
 
@@ -50,11 +50,10 @@ The project focuses on implementing real-world hotel reservation logic, includin
 - Automatic food quantity calculation
 - Linking food orders to reservations
 
-\</td>
-\</tr>
-
-\<tr>
-\<td width="50%">
+</td>
+</tr>
+<tr>
+<td width="50%">
 
 ### 👤 User Management
 
@@ -62,9 +61,8 @@ The project focuses on implementing real-world hotel reservation logic, includin
 - User management
 - Reservation management
 
-\</td>
-
-\<td width="50%">
+</td>
+<td width="50%">
 
 ### 🇮🇷 Persian Support
 
@@ -73,51 +71,51 @@ The project focuses on implementing real-world hotel reservation logic, includin
 - Persian date handling
 - Right-to-left (RTL) interface support
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🛠️ Tech Stack
 
-\<p align="center">
+<p align="center">
 
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
 
-\<img src="[https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)">
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white">
 
-\<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)">
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white">
 
-\<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)">
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
 
-\<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
 
-\<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
 
-\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 
-\</p>
+</p>
 
 ---
 
 # 📸 Screenshots
 
-\<p align="center">
-&#x20; \<img src="img.png" width="90%" alt="Hotel Reservation">
-\</p>
+<p align="center">
+  <img src="img.png" width="90%" alt="Hotel Reservation">
+</p>
 
-\<p align="center">
-&#x20; \<img src="img_2.png" width="90%" alt="Reservation Management">
-\</p>
+<p align="center">
+  <img src="img_2.png" width="90%" alt="Reservation Management">
+</p>
 
-\<p align="center">
-&#x20; \<img src="img_3.png" width="90%" alt="Food Reservation">
-\</p>
+<p align="center">
+  <img src="img_3.png" width="90%" alt="Food Reservation">
+</p>
 
-\<p align="center">
-&#x20; \<img src="img_4.png" width="90%" alt="Admin Panel">
-\</p>
+<p align="center">
+  <img src="img_4.png" width="90%" alt="Admin Panel">
+</p>
 
 ---
 
@@ -255,17 +253,21 @@ Possible future improvements include:
 
 # 👨‍💻 Developer
 
-\<p align="center">
+<p align="center">
 
-\<strong>Mohammad Amin Jorian\</strong>
+<strong>Mohammad Amin Jorian</strong>
 
-\<br>\<br>
+<br><br>
 
-\<a href="[https://github.com/MohammadAminJorian](https://github.com/MohammadAminJorian)">   \<img src="[https://img.shields.io/badge/GitHub-MohammadAminJorian-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-MohammadAminJorian-181717?style=for-the-badge\&logo=github)" alt="GitHub"> \</a>
+<a href="https://github.com/MohammadAminJorian">
+  <img src="https://img.shields.io/badge/GitHub-MohammadAminJorian-181717?style=for-the-badge&logo=github" alt="GitHub">
+</a>
 
-\<a href="[https://mohammadaminjorian.github.io/Portfolio/](https://mohammadaminjorian.github.io/Portfolio/)">   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20My%20Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20My%20Portfolio-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"> \</a>
+<a href="https://mohammadaminjorian.github.io/Portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+</a>
 
-\</p>
+</p>
 
 ---
 
@@ -275,30 +277,30 @@ If you find this project useful or interesting, consider giving it a ⭐ on GitH
 
 ---
 
-\<p align="center">
-&#x20; Built with Python & Django
-\</p>
+<p align="center">
+  Built with Python & Django
+</p>
 
-\<br>
-\<br>
+<br>
+<br>
 
 # 🇮🇷 سامانه رزرو هتل
 
-\<p align="center">
-&#x20; \<strong>یک پلتفرم مدرن مبتنی بر Django برای مدیریت رزرو اتاق‌های هتل\</strong>
-\</p>
+<p align="center">
+  <strong>یک پلتفرم مدرن مبتنی بر Django برای مدیریت رزرو اتاق‌های هتل</strong>
+</p>
 
-\<p align="center">
-&#x20; رزرو اتاق • مدیریت غذا • تأیید شماره تلفن • تقویم جلالی • پنل مدیریت سفارشی
-\</p>
+<p align="center">
+  رزرو اتاق • مدیریت غذا • تأیید شماره تلفن • تقویم جلالی • پنل مدیریت سفارشی
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/MohammadAminJorian/hotel_reserve](https://github.com/MohammadAminJorian/hotel_reserve)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-مخزن%20پروژه-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-مخزن%20پروژه-181717?style=for-the-badge\&logo=github)" alt="GitHub">
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
-&#x20; \<img src="[https://img.shields.io/badge/Django-Framework-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-Framework-092E20?style=for-the-badge\&logo=django\&logoColor=white)" alt="Django">
-\</p>
+<p align="center">
+  <a href="https://github.com/MohammadAminJorian/hotel_reserve">
+    <img src="https://img.shields.io/badge/GitHub-مخزن%20پروژه-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Django-Framework-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
+</p>
 
 ---
 
@@ -312,9 +314,9 @@ If you find this project useful or interesting, consider giving it a ⭐ on GitH
 
 ## ✨ امکانات پروژه
 
-\<table>
-\<tr>
-\<td width="50%">
+<table>
+<tr>
+<td width="50%">
 
 ### 🛏️ سیستم رزرو
 
@@ -324,9 +326,8 @@ If you find this project useful or interesting, consider giving it a ⭐ on GitH
 - تشخیص تداخل رزروها
 - اعتبارسنجی اختصاصی اطلاعات رزرو
 
-\</td>
-
-\<td width="50%">
+</td>
+<td width="50%">
 
 ### 🍽️ مدیریت غذا
 
@@ -334,11 +335,10 @@ If you find this project useful or interesting, consider giving it a ⭐ on GitH
 - محاسبه خودکار تعداد غذا
 - اتصال سفارش‌های غذا به رزروها
 
-\</td>
-\</tr>
-
-\<tr>
-\<td width="50%">
+</td>
+</tr>
+<tr>
+<td width="50%">
 
 ### 👤 مدیریت کاربران
 
@@ -346,9 +346,8 @@ If you find this project useful or interesting, consider giving it a ⭐ on GitH
 - مدیریت کاربران
 - مدیریت رزروها
 
-\</td>
-
-\<td width="50%">
+</td>
+<td width="50%">
 
 ### 🇮🇷 پشتیبانی فارسی
 
@@ -357,51 +356,51 @@ If you find this project useful or interesting, consider giving it a ⭐ on GitH
 - مدیریت تاریخ‌های فارسی
 - پشتیبانی از رابط کاربری راست‌چین (RTL)
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🛠️ تکنولوژی‌های استفاده‌شده
 
-\<p align="center">
+<p align="center">
 
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
 
-\<img src="[https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)">
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white">
 
-\<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)">
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white">
 
-\<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)">
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
 
-\<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
 
-\<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
 
-\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 
-\</p>
+</p>
 
 ---
 
 # 📸 تصاویر پروژه
 
-\<p align="center">
-&#x20; \<img src="img.png" width="90%" alt="Hotel Reservation">
-\</p>
+<p align="center">
+  <img src="img.png" width="90%" alt="Hotel Reservation">
+</p>
 
-\<p align="center">
-&#x20; \<img src="img_2.png" width="90%" alt="Reservation Management">
-\</p>
+<p align="center">
+  <img src="img_2.png" width="90%" alt="Reservation Management">
+</p>
 
-\<p align="center">
-&#x20; \<img src="img_3.png" width="90%" alt="Food Reservation">
-\</p>
+<p align="center">
+  <img src="img_3.png" width="90%" alt="Food Reservation">
+</p>
 
-\<p align="center">
-&#x20; \<img src="img_4.png" width="90%" alt="Admin Panel">
-\</p>
+<p align="center">
+  <img src="img_4.png" width="90%" alt="Admin Panel">
+</p>
 
 ---
 
@@ -539,17 +538,21 @@ hotel_reserve/
 
 # 👨‍💻 توسعه‌دهنده
 
-\<p align="center">
+<p align="center">
 
-\<strong>Mohammad Amin Jorian\</strong>
+<strong>Mohammad Amin Jorian</strong>
 
-\<br>\<br>
+<br><br>
 
-\<a href="[https://github.com/MohammadAminJorian](https://github.com/MohammadAminJorian)">   \<img src="[https://img.shields.io/badge/GitHub-MohammadAminJorian-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-MohammadAminJorian-181717?style=for-the-badge\&logo=github)" alt="GitHub"> \</a>
+<a href="https://github.com/MohammadAminJorian">
+  <img src="https://img.shields.io/badge/GitHub-MohammadAminJorian-181717?style=for-the-badge&logo=github" alt="GitHub">
+</a>
 
-\<a href="[https://mohammadaminjorian.github.io/Portfolio/](https://mohammadaminjorian.github.io/Portfolio/)">   \<img src="[https://img.shields.io/badge/Portfolio-مشاهده%20Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-مشاهده%20Portfolio-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"> \</a>
+<a href="https://mohammadaminjorian.github.io/Portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-مشاهده%20Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+</a>
 
-\</p>
+</p>
 
 ---
 
@@ -559,6 +562,6 @@ hotel_reserve/
 
 ---
 
-\<p align="center">
-&#x20; ساخته‌شده با Python و Django
-\</p>
+<p align="center">
+  ساخته‌شده با Python و Django
+</p>
